@@ -16,11 +16,11 @@
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript (or your frontend framework)
-- **Backend:** Python (Flask/FastAPI/Django), Node.js (if applicable)
-- **AI/ML:** TensorFlow / PyTorch for emotion classification
+- **Frontend:** HTML, CSS, JavaScript 
+- **Backend:** Python (Flask/FastAPI/Django)
+- **AI/ML:** TensorFlow for emotion classification
 - **Audio Processing:** librosa, pyaudio, scipy
-- **Database:** MySQL / SQLite / MongoDB (if storing results)
+- **Database:** MySQL 
 
 ---
 
